@@ -305,6 +305,16 @@ ML-стартап, исследовательская команда или ко
 *   **Тогда:** Система блокирует создание сессии и возвращает ошибку о нехватке средств.
 
 ---
+№№ Wireframes
+### Экран 1. Каталог GPU
+
+<img width="745" height="1023" alt="image" src="https://github.com/user-attachments/assets/c29a8eb3-ace2-48c3-bb5e-8a8d989f4a8a" />
+
+### Экран 2. Панель управления поставщика
+
+<img width="906" height="590" alt="image" src="https://github.com/user-attachments/assets/26e1959a-7169-4337-a5c2-d10c436b4430" />
+
+---
 
 ## API-First (JSON Контракты)
 ### Создание новой аренды
