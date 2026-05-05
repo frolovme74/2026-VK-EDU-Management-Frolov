@@ -305,7 +305,7 @@ ML-стартап, исследовательская команда или ко
 *   **Тогда:** Система блокирует создание сессии и возвращает ошибку о нехватке средств.
 
 ---
-№№ Wireframes
+## Wireframes
 ### Экран 1. Каталог GPU
 
 <img width="745" height="1023" alt="image" src="https://github.com/user-attachments/assets/c29a8eb3-ace2-48c3-bb5e-8a8d989f4a8a" />
